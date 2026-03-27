@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: aliceblue;
+    align-items: center;
+    justify-content: center;
+    }
+
+.signup-box{
+    background: linear-gradient( to right, rgb(243, 205, 205),rgb(230, 221, 230), rgb(228, 191, 228));
+    width: 400px;
+    margin: auto;
+    padding: 50px;
+    margin-top: 30px;
+    border-radius: 6px;
+
+}
+
+.signup-box h3, .signup-box h2{
+    color: gray;
+}
+
+/* input{
+    padding: 10px;
+    width: 100%;
+} */
+
+input:not([type="radio"]):not([type="checkbox"]), textarea{
+    padding: 10px;
+    width: 94%;
+    border: 1px solid purple;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+input:focus{
+    outline: none;
+    
+}
+
+select{
+    padding: 10px;
+    width: 99%;
+    border: 1px solid purple;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+input[type="radio"], input[type="checkbox"]{
+    margin-bottom: 10px;
+}
+button{
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 15px;
+    background-color: purple;
+    color: white;
+}
+
+button:hover{
+    background-color: rgb(239, 190, 190);
+}
+.comment-ontop-box{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.already{
+    text-align: center;
+    margin-top: 20px;
+}
+
+header{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 40px;
+    position: sticky;
+    top: 0%;
+}
+
+header h1{
+    color: rgb(87, 3, 87);
+}
+
+.journey{
+    background: linear-gradient( to right, red,purple, purple);
+    padding: 100px;
+    text-align: center;
+    color: white;
+}
+nav a{
+    text-decoration: none;
+    color: purple;
+    padding: 10px;
+    
+}
+
+nav a:hover{
+    text-decoration: underline;
+    font-weight: bolder;
+}
+
+.king{
+    margin-bottom: 30px;
+}
+footer{
+    background: linear-gradient( to right, red,purple, purple);
+    text-align: center;
+    padding: 6px;
+    color: white;
+    margin-top: 25px;
+}
+
+.welcome-to-letz{
+    background: linear-gradient( to right, red,purple, purple);
+    padding: 170px;
+    text-align: center;
+    color: white;
+}
+
+.welcome-to-letz h1{
+    margin-bottom: 10px;
+}
+
+.our-goals{
+    padding: 100px 130px;
+    text-align: center;
+}
+
+@media(max-width: 768px){
+    .welcome-to-letz{
+        padding: 50px;
+    }
+}
+
+@media(max-width: 768px){
+    .our-goals{
+        padding: 20px 55px;
+    }
+}
+
+@media(max-width: 768px){
+    header{
+        padding: 10px 16px;
+    }
+}
+
+@media(max-width: 768px){
+    header h1{
+        font-size: 22px;
+    }
+}
+
+@media(max-width: 768px){
+    nav a{
+        font-size: 13px;
+    }
+}
+
+@media(max-width: 768px){
+    .journey{
+        padding: 50px;
+    }
+}
+
+@media(max-width: 768px){
+    .signup-box{
+        width: 250px;
+    }
+}
+
+
